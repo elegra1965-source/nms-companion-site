@@ -1,2 +1,2 @@
-# Held until companion.nomansskyhub.app is live (then uncomment: old Netlify address -> family domain, real 301)
-# https://nms-companion-site.netlify.app/*  https://companion.nomansskyhub.app/:splat  301!
+# Old Netlify address -> the family domain (same rule as the other sites). A real 301 so search engines move the ranking.
+https://nms-companion-site.netlify.app/*  https://companion.nomansskyhub.app/:splat  301!

@@ -124,6 +124,7 @@
   @media (prefers-reduced-motion:reduce){.faq-q summary::before{transition:none}}
 
   .brand-row{display:flex;align-items:center;justify-content:center;gap:10px}
+  .hero-vid{display:block;margin:6px auto 12px;width:100%;max-width:640px;height:auto;border:1px solid var(--border-soft);border-radius:10px;background:#000}
   .hero-img{display:block;margin:6px auto 2px;width:112px;height:112px;object-fit:contain;animation:bob 2.6s ease-in-out infinite}
   @keyframes bob{50%{transform:translateY(-7px)}}
   .lead{text-align:center;color:var(--text);font-size:16px;line-height:1.5;margin:6px auto 18px;max-width:560px}
@@ -144,6 +145,7 @@
   .feat{margin:0;padding:0;list-style:none}.feat li{padding:9px 0;border-top:1px solid var(--border-soft);font-size:15px;line-height:1.45}.feat li:first-child{border-top:0}.feat b{color:var(--white)}
   .mobile-only{display:none}
   .on-mobile .mobile-only{display:block}.on-mobile .dl-main{display:none}
+  button.dl-main{font:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}.on-mobile .dl-main.share-btn{display:flex;margin-bottom:12px}
   .hs-glyphs{font-variant-ligatures:none}
 </style>
 </head>
@@ -156,7 +158,7 @@
     <button type="button" class="install-btn" data-lang-btn aria-label="Language"><img class="ci" src="/crystal/ci-globe.webp?v=20261112" alt="Language" width="20" height="20"><span>Language</span></button>
   </div>
 
-  <img class="hero-img" src="img/laylaps.webp" alt="Laylaps, a small blue sentinel drone" width="112" height="112">
+  <video class="hero-vid" id="heroVid" src="img/hero.webm" poster="img/hero-poster.jpg" autoplay muted loop playsinline width="840" height="341" aria-label="Laylaps, a small blue sentinel drone, floating over a No Man's Sky star map and drifting across the screen"></video>
   <p class="lead">Meet Laylaps. He floats on your screen while you play, shares random quotes, lore and tips, and comes with expeditions, a Portal Dialer, an Atlas assistant, a Catalogue and alerts.</p>
 
   <div class="trans-box" id="dlBox">
@@ -164,6 +166,7 @@
     <a class="dl-main" id="dlMain" href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Setup.exe" download="NMS-Companion-Setup.exe"><img class="ci" src="/crystal/ci-install.webp?v=20261112" alt="" width="24" height="24"><span id="dlMainLbl">Download for Windows</span></a>
     <div class="dl-note" id="dlNote">Free. The right file for your computer is chosen for you.</div>
     <div class="dl-note mobile-only" id="dlMobile">NMS Companion runs on a computer. Open this page on your PC, Mac or Linux machine to download it.</div>
+    <button type="button" class="dl-main share-btn mobile-only" id="shareBtn"><img class="ci" src="/crystal/ci-share.webp?v=20261112" alt="Share" width="24" height="24"><span id="shareLbl">Send this link to my computer</span></button>
     <div class="dl-others" id="dlOthers" translate="no">
       <a href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Setup.exe" download="NMS-Companion-Setup.exe" data-os="win">Windows</a>
       <a href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Mac-arm64.dmg" download="NMS-Companion-Mac-arm64.dmg" data-os="mac-arm">Mac · Apple chip</a>
@@ -236,9 +239,16 @@
     if(mobile)document.body.classList.add('on-mobile');
     document.querySelectorAll('#dlOthers a').forEach(function(a){var d=a.getAttribute('data-os');a.classList.toggle('sel',!mobile&&(d===os||(os==='mac'&&d==='mac-arm')));});
   }
-  set();document.addEventListener('nms-lang',set);
+  var sb=document.getElementById('shareBtn'),sl=document.getElementById('shareLbl'),U='https://companion.nomansskyhub.app/';
+  if(sb)sb.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:'NMS Companion',url:U}).catch(function(){});return;}
+    var done=function(){sl.textContent=T('Link copied. Paste it on your computer.');setTimeout(function(){sl.textContent=T('Send this link to my computer');},3500);};
+    try{navigator.clipboard.writeText(U).then(done,function(){prompt('',U);});}catch(e){prompt('',U);}
+  });
+  set();document.addEventListener('nms-lang',function(){set();if(sl)sl.textContent=T('Send this link to my computer');});
 })();
 </script>
+<script>(function(){var v=document.getElementById('heroVid');if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause();}})();</script>
 <script src="/nms-tour.js?v=3"></script>
 <script>NMSTour.init({id:'companion',button:{after:'[data-lang-btn]',className:'install-btn',label:'\u25b7 TOUR'},steps:[{"sel":"#dlMain","title":"Your download","body":"The right file for your computer is picked for you. One tap and it downloads, no GitHub page in between."},{"sel":"#dlOthers","title":"Another system?","body":"Pick Windows, Mac (Apple chip or Intel) or Linux here. Not sure which Mac you have? The Help box at the bottom explains."},{"sel":"#shotsBox","title":"What Laylaps does","body":"He floats on your screen, decodes alerts from the alien font, and comes with expeditions, a Portal Dialer, an Atlas assistant and a Catalogue."}]});</script>
 <script src="/nms-totop.js?v=3"></script>

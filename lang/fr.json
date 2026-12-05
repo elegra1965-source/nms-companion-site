@@ -27,7 +27,7 @@
 "Which Mac do I have?": "Quel Mac ai-je ?",
 "Apple menu, then About This Mac. If it says Apple M1, M2, M3 or newer, choose Apple chip. If it says Intel, choose Intel. The first time, right-click the app and choose Open.": "Menu Pomme, puis À propos de ce Mac. Si tu vois Apple M1, M2, M3 ou plus récent, choisis Puce Apple. Si tu vois Intel, choisis Intel. La première fois, fais un clic droit sur l'application et choisis Ouvrir.",
 "Is it safe?": "Est-ce sûr ?",
-"The code is public on GitHub. The app only contacts the Hub for the expedition schedule, nomanssky.com for official news and GitHub for updates. Your Catalogue and settings stay on your computer.": "Le code est public sur GitHub. L'application contacte seulement le Hub pour le calendrier des expéditions, nomanssky.com pour les actualités officielles et GitHub pour les mises à jour. Ton Catalogue et tes réglages restent sur ton ordinateur.",
+"The code is public on GitHub. The app only contacts the Hub (expedition schedule and the rare pet list), GitHub (updates, checked about every 10 minutes while it is open, and voice packs you choose), Google Fonts (the fonts) and jsDelivr (picture reading files, only when you use that). If you add your own Claude key, your Atlas questions go to Anthropic, with the expedition status and any Catalogue entries Atlas looks up for them. Weather alerts, if you turn them on, send the city you type to OpenStreetMap and Open-Meteo. Your Catalogue and settings stay on your computer.": "Le code est public sur GitHub. L'application contacte seulement le Hub (calendrier des expéditions et liste des compagnons rares), GitHub (mises à jour, vérifiées environ toutes les 10 minutes tant qu'elle est ouverte, et les packs vocaux que tu choisis), Google Fonts (les polices) et jsDelivr (fichiers de lecture d'image, seulement quand tu t'en sers). Si tu ajoutes ta propre clé Claude, tes questions à l'Atlas vont à Anthropic, avec l'état de l'expédition et les entrées du Catalogue que l'Atlas consulte pour elles. Les alertes météo, si tu les actives, envoient la ville que tu saisis à OpenStreetMap et Open-Meteo. Ton Catalogue et tes réglages restent sur ton ordinateur.",
 "No Man's Sky, its names, pictures and sounds belong to Hello Games. The Atlas and Laylaps artwork is used as fan art with credit to Hello Games.": "No Man's Sky, ses noms, images et sons appartiennent à Hello Games. Les illustrations d'Atlas et de Laylaps sont utilisées comme fan art, avec mention de Hello Games.",
 "◆ Alphabet Translator": "◆ Traducteur d'alphabet",
 "Laylaps, the NMS Companion sentinel": "Laylaps, la sentinelle de NMS Companion",
@@ -68,5 +68,10 @@
 "Put him to sleep, then wake him up.": "Mets-le au lit, puis réveille-le.",
 "A real alert pops up and decodes.": "Une vraie alerte apparaît et se décode.",
 "Send this link to my computer": "Envoyer ce lien à mon ordinateur",
-"Link copied. Paste it on your computer.": "Lien copié. Colle-le sur ton ordinateur."
+"Link copied. Paste it on your computer.": "Lien copié. Colle-le sur ton ordinateur.",
+"My sensors found nothing here. Even the Atlas has no record of this place.": "Mes capteurs ne trouvent rien ici. Même l'Atlas n'a aucune trace de cet endroit.",
+"ERROR 404": "ERREUR 404",
+"SIGNAL LOST": "SIGNAL PERDU",
+"Back to the Companion": "Retour au Companion",
+"Go to the No Man's Sky Hub": "Aller au No Man's Sky Hub"
 }

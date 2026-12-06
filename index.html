@@ -239,7 +239,7 @@
 </div>
 <script src="companion-skin.js"></script>
 <script src="/nms-feedback/nms-feedback.js?v=20261206" data-tool="companion" defer></script>
-<script>window.addEventListener("load",function(){if(/[?&]feedback=1|#feedback/.test(location.search+location.hash))setTimeout(function(){var b=document.getElementById("fbOpenBtn");if(b)b.click();},600);});</script>
+<script>window.addEventListener("load",function(){if(/[?&]feedback=1|#feedback/.test(location.search+location.hash))setTimeout(function(){var b=document.getElementById("fbOpenBtn");if(b)b.click();var q=new URLSearchParams(location.search),ty=q.get("fbtype"),tx=q.get("fbtext");if(ty||tx)setTimeout(function(){var r=document.querySelector('input[name=fbType][value="'+(ty==="bug"||ty==="idea"||ty==="other"?ty:"review")+'"]');if(r){r.checked=true;r.dispatchEvent(new Event("change",{bubbles:true}));r.click&&r.click();}var t=document.getElementById("fbText");if(t&&tx){t.value=tx.slice(0,1000);t.dispatchEvent(new Event("input",{bubbles:true}));}},300);},600);});</script>
 <script>
 (function(){
   var R='https://github.com/elegra1965-source/nms-companion/releases/latest/download/';

@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NMS Companion: free Laylaps desktop sentinel for No Man's Sky | Download</title>
 <script src="/calm.js?v=3"></script>
-<script src="/lang.js?v=7"></script>
+<script src="/lang.js?v=8"></script>
 <script src="/nms-events.js?v=20261123" defer></script>
 <meta name="robots" content="max-image-preview:large">
 <meta name="description" content="Free No Man's Sky desktop companion for Windows, Mac and Linux. Laylaps floats on your screen, shares random quotes, lore and tips, and comes with expeditions, a Portal Dialer, an Atlas assistant, a Catalogue and alerts.">
@@ -144,7 +144,7 @@
   .cap{font-size:14px;color:var(--text-dim);line-height:1.5;margin-top:8px}
   .feat{margin:0;padding:0;list-style:none}.feat li{padding:9px 0;border-top:1px solid var(--border-soft);font-size:15px;line-height:1.45}.feat li:first-child{border-top:0}.feat b{color:var(--white)}
   .mobile-only{display:none}
-  .on-mobile .mobile-only{display:block}.on-mobile .dl-main{display:none}
+  .on-mobile .mobile-only{display:block}#mailShare{display:none;text-align:center;margin-top:8px}.on-mobile #mailShare.on{display:block}.on-mobile .dl-main{display:none}
   button.dl-main{font:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}.on-mobile .dl-main.share-btn{display:flex;margin-bottom:12px}
   .hs-glyphs{font-variant-ligatures:none}
 </style>
@@ -167,6 +167,7 @@
     <div class="dl-note" id="dlNote">Free. The right file for your computer is chosen for you.</div>
     <div class="dl-note mobile-only" id="dlMobile">NMS Companion runs on a computer. Open this page on your PC, Mac or Linux machine to download it.</div>
     <button type="button" class="dl-main share-btn mobile-only" id="shareBtn"><img class="ci" src="/crystal/ci-share.webp?v=20261112" alt="Share" width="24" height="24"><span id="shareLbl">Send this link to my computer</span></button>
+    <a class="dl-note" id="mailShare" href="mailto:?subject=NMS%20Companion&amp;body=https%3A%2F%2Fcompanion.nomansskyhub.app%2F">Email it to me</a>
     <div class="dl-others" id="dlOthers" translate="no">
       <a href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Setup.exe" download="NMS-Companion-Setup.exe" data-os="win">Windows</a>
       <a href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Mac-arm64.dmg" download="NMS-Companion-Mac-arm64.dmg" data-os="mac-arm">Mac · Apple chip</a>
@@ -199,6 +200,20 @@
     </div></div>
   </details>
 
+  <details class="chart faq" id="voiceBox">
+    <summary class="chart-head"><span class="pip"></span><span class="kick">Voice</span><span class="ttl">Talk to Laylaps</span><span class="arr">&#9662;</span></summary>
+    <div class="faq-body">
+    <p><b>English only for now.</b> Voice runs on your computer and nothing is recorded or sent anywhere. Press Alt+Shift+L, or choose Talk to me in his tap menu. Turn on Always listening in the same menu and just say Hey Laylaps first (off by default).</p>
+    <details class="faq-q" open><summary>What can I say?</summary><p>Go to sleep · Wake up · What is the expedition · Open the dialer · Open the atlas · Open the catalogue · Tell me a tip · Tell me something · Hello · Thank you · Stop listening · What can I say</p></details>
+    <div class="shots">
+      <div><img class="shot" src="img/voice-tap-menu.webp" alt="Laylaps tap menu with Talk to me and Always listening options" width="364" height="585" loading="lazy"><div class="cap">Talk to me is in his tap menu.</div></div>
+      <div><img class="shot" src="img/voice-listening.webp" alt="Laylaps listening, with a glowing microphone indicator" width="507" height="426" loading="lazy"><div class="cap">He listens and shows it.</div></div>
+      <div><img class="shot" src="img/voice-heard-sleep.webp" alt="Laylaps showing the words go to sleep after hearing them" width="503" height="370" loading="lazy"><div class="cap">He shows what he heard.</div></div>
+      <div><img class="shot" src="img/voice-tip-reply.webp" alt="Laylaps answering with a tip after being asked for one" width="497" height="390" loading="lazy"><div class="cap">Ask for a tip and he answers.</div></div>
+    </div>
+    <p class="cap">A demo video is coming soon. Other languages will be looked at later.</p></div>
+  </details>
+
   <details class="chart faq">
     <summary class="chart-head"><span class="pip"></span><span class="kick">Help</span><span class="ttl">Windows says "unknown publisher"?</span><span class="arr">&#9662;</span></summary>
     <div class="faq-body"><details class="faq-q" open><summary>What do I click?</summary><p>The app is free and not code-signed yet, so Windows may show a blue warning. Click More info, then Run anyway. After that, updates install by themselves inside the app.</p></details>
@@ -210,6 +225,7 @@
     <div translate="no" style="font-family:'Orbitron',monospace;font-size:10px;letter-spacing:1px;color:var(--text-dim)">Built by elegra1965 &middot; Traveller T672B774 &middot; Friend code MGD8-C6PP-XKFGT</div>
     <div style="font-size:10.5px;color:var(--text-dim);margin-top:8px;line-height:1.5">A free, fan-made project inspired by the aesthetic of No Man's Sky. Not affiliated with, sponsored by, or endorsed by Hello Games.<br>No Man's Sky, its names, pictures and sounds belong to Hello Games. The Atlas and Laylaps artwork is used as fan art with credit to Hello Games.</div>
     <div style="font-size:10.5px;color:var(--text-dim);margin-top:6px;line-height:1.5">Visits, downloads and button use are counted anonymously with GoatCounter: no cookies, nothing that identifies you.</div>
+    <div style="margin-top:12px"><button type="button" class="nms-fb-btn" id="fbOpenBtn" data-nms-feedback aria-haspopup="dialog" style="display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid rgba(0,229,255,.3);color:var(--cyan);font-family:'Orbitron',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:10px 16px;cursor:pointer"><img class="nms-fb-ico" src="/nms-feedback/fb-ico-review.webp?v=20261206" srcset="/nms-feedback/fb-ico-review@2x.webp?v=20261206 2x" alt="Reviews and feedback" width="20" height="20"><span data-fbt="REVIEWS &amp; FEEDBACK">REVIEWS &amp; FEEDBACK</span></button></div>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px">
       <span style="flex-basis:100%;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:'Orbitron',sans-serif;text-transform:uppercase;font-size:10px;letter-spacing:2px;color:var(--cyan)"><img class="ci" src="/nms-ci/ci-nodes.webp?v=20261121" srcset="/nms-ci/ci-nodes@2x.webp?v=20261121 2x" alt="Other nodes" width="20" height="20"> Other Nodes</span>
       <a href="https://nomansskyhub.app" target="_blank" rel="noopener" style="color:var(--cyan);text-decoration:none;font-size:10.5px;letter-spacing:.5px">&#9670; No Man's Sky Hub</a>
@@ -222,6 +238,8 @@
   </footer>
 </div>
 <script src="companion-skin.js"></script>
+<script src="/nms-feedback/nms-feedback.js?v=20261206" data-tool="companion" defer></script>
+<script>window.addEventListener("load",function(){if(/[?&]feedback=1|#feedback/.test(location.search+location.hash))setTimeout(function(){var b=document.getElementById("fbOpenBtn");if(b)b.click();},600);});</script>
 <script>
 (function(){
   var R='https://github.com/elegra1965-source/nms-companion/releases/latest/download/';
@@ -240,9 +258,10 @@
     document.querySelectorAll('#dlOthers a').forEach(function(a){var d=a.getAttribute('data-os');a.classList.toggle('sel',!mobile&&(d===os||(os==='mac'&&d==='mac-arm')));});
   }
   var sb=document.getElementById('shareBtn'),sl=document.getElementById('shareLbl'),U='https://companion.nomansskyhub.app/';
+  var ml=document.getElementById('mailShare');if(ml&&!navigator.share){ml.classList.add('on');}
   if(sb)sb.addEventListener('click',function(){
     if(navigator.share){navigator.share({title:'NMS Companion',url:U}).catch(function(){});return;}
-    var done=function(){sl.textContent=T('Link copied. Paste it on your computer.');setTimeout(function(){sl.textContent=T('Send this link to my computer');},3500);};
+    var done=function(){sl.textContent=T('Link copied. Open it on your computer.');setTimeout(function(){sl.textContent=T('Send this link to my computer');},3500);};
     try{navigator.clipboard.writeText(U).then(done,function(){prompt('',U);});}catch(e){prompt('',U);}
   });
   set();document.addEventListener('nms-lang',function(){set();if(sl)sl.textContent=T('Send this link to my computer');});

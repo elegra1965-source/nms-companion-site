@@ -6,12 +6,14 @@ The download page for the free [NMS Companion](https://github.com/elegra1965-sou
 
 ## What the page does
 - Picks the right installer for the visitor's computer (Windows, Mac Apple chip or Intel, Linux) and downloads it straight from the latest GitHub release, so nobody has to browse GitHub. The links always point at the newest release, so the page never needs updating for a new app version.
-- Windows portable version, a short "What it does" box with the Laylaps alert clip, and a Help fold-out for the Windows "unknown publisher" warning and "which Mac do I have".
-- On a phone it says to open the page on a computer.
-- English plus Spanish, German, Dutch, Polish, French, Portuguese (Brazil) and Italian, a quick tour, Calm mode, and the Other Nodes list, like every Hub site.
+- Windows portable version, a short "What it does" box, folds for videos, **Made for playing** (game mode, typed questions, portal address spotter, Laylaps' own voice, start with computer), **Talk to Laylaps** and Help.
+- On a phone it says to open the page on a computer, and can send the link to yourself.
+- English plus Spanish, German, Dutch, Polish, French, Portuguese (Brazil), Italian, Russian, Ukrainian, Chinese (Simplified), Japanese and Korean, a quick tour, Calm mode, reviews and feedback, and the Other Nodes list, like every Hub site.
+
+![The Made for playing section: Laylaps in game mode, the type box and a spotted portal address](screenshots/made-for-playing.jpg)
 
 ## Privacy
-The page sends nothing about you anywhere. Visits and download clicks are counted anonymously with GoatCounter (no cookies, nothing that identifies you), the same as the other Hub sites.
+The page sends nothing about you anywhere. Visits, downloads and button use are counted anonymously with GoatCounter (no cookies, nothing that identifies you), the same as the other Hub sites.
 
 ## How it is built
 A plain static site (no build step): `index.html`, the shared Hub scripts (`lang.js`, `calm.js`, `nms-tour.js`, `nms-events.js`, `nms-totop.js`), `lang/*.json` language packs, `img/` pictures. Netlify publishes the repo root; a commit that only changes `*.md` or `screenshots/` does not trigger a deploy.

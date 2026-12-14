@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NMS Companion: free Laylaps desktop sentinel for No Man's Sky | Download</title>
 <script src="/calm.js?v=3"></script>
-<script src="/lang.js?v=10"></script>
+<script src="/lang.js?v=12"></script>
 <script src="/nms-events.js?v=20261123" defer></script>
 <meta name="robots" content="max-image-preview:large">
 <meta name="description" content="Free No Man's Sky desktop companion for Windows, Mac and Linux. Laylaps floats on your screen, shares random quotes, lore and tips, and comes with expeditions, a Portal Dialer, an Atlas assistant, a Catalogue and alerts.">
@@ -140,7 +140,7 @@
   .dl-others a:hover{background:rgba(0,229,255,.16)}
   .dl-others a.sel{border-color:var(--gold);color:var(--gold)}
   @media (max-width:420px){.dl-others{grid-template-columns:1fr}}
-  .shot{width:100%;display:block;border:1px solid var(--border-soft);border-radius:10px;background:#000}
+  .shot{width:100%;height:auto;display:block;border:1px solid var(--border-soft);border-radius:10px;background:#000}
   .shots{display:grid;grid-template-columns:1fr;gap:14px;margin-top:6px}
   .cap{font-size:14px;color:var(--text-dim);line-height:1.5;margin-top:8px}
   .feat{margin:0;padding:0;list-style:none}.feat li{padding:9px 0;border-top:1px solid var(--border-soft);font-size:15px;line-height:1.45}.feat li:first-child{border-top:0}.feat b{color:var(--white)}
@@ -182,6 +182,7 @@
     <div class="trans-label">What it does</div>
     <ul class="feat">
       <li><b>Laylaps</b> floats on your screen, wanders, reacts when you tap or throw him, and sleeps when you ask or when you are away.</li>
+      <li><b>Made for playing</b>: he moves aside and keeps quiet while you are in No Man's Sky, and you can ask him things by typing or talking.</li>
       <li><b>Alerts</b> for new expeditions, 24 hour and 1 hour reminders, and update day.</li>
       <li><b>Portal Dialer</b>, <b>Atlas assistant</b> and a <b>Catalogue</b> for your systems, bases, discoveries and pets.</li>
       <li>Everything is saved on your own computer. Nothing about you is sent anywhere.</li>
@@ -201,10 +202,28 @@
     </div></div>
   </details>
 
+  <details class="chart faq" id="playBox">
+    <summary class="chart-head"><span class="pip"></span><span class="kick">New</span><span class="ttl">Made for playing</span><span class="arr">&#9662;</span></summary>
+    <div class="faq-body">
+    <ul class="feat">
+      <li><b>Game mode.</b> When No Man's Sky starts on your computer he glides to a corner and keeps quiet, then welcomes you back with how long you played.</li>
+      <li><b>Ask by typing.</b> Tap him, choose Ask me and type your question.</li>
+      <li><b>Portal address spotter.</b> Copy an address, or snip a picture of the glyphs, and he shows the glyphs and hex address, ready to dial.</li>
+      <li><b>His own voice.</b> Retro computer and four more styles, after a one-time download of about 65 MB. His own voice speaks English.</li>
+      <li><b>Start with your computer</b>, so he is there when you sit down.</li>
+    </ul>
+    <p class="cap">The spotter, spoken answers and starting with your computer are off until you switch them on.</p>
+    <div class="shots">
+      <div><img class="shot" src="img/made-game.webp" alt="Laylaps saying that No Man's Sky is running and he will keep quiet" width="440" height="309" loading="lazy"><div class="cap">He knows when you are playing.</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start"><div><img class="shot" src="img/made-ask.webp" alt="The box for typing a question to Laylaps" width="324" height="341" loading="lazy"><div class="cap">Type a question.</div></div>
+      <div><img class="shot" src="img/made-glyphs.webp" alt="A spotted portal address shown as glyphs and hex with a Dial it button" width="324" height="349" loading="lazy"><div class="cap">Copied addresses, ready to dial.</div></div></div>
+    </div></div>
+  </details>
+
   <details class="chart faq" id="voiceBox">
     <summary class="chart-head"><span class="pip"></span><span class="kick">Voice</span><span class="ttl">Talk to Laylaps</span><span class="arr">&#9662;</span></summary>
     <div class="faq-body">
-    <p><b>English only for now.</b> Voice runs on your computer and nothing is recorded or sent anywhere. Press Alt+Shift+L, or choose Talk to me in his tap menu. Turn on Always listening in the same menu and just say Hey Laylaps first (off by default).</p>
+    <p><b>13 languages.</b> Voice runs on your computer and nothing is recorded or sent anywhere. Press Alt+Shift+L, or choose Talk to me in his tap menu. Turn on Always listening in the same menu and just say Hey Laylaps first (off by default).</p>
     <details class="faq-q" open><summary>What can I say?</summary><p>Go to sleep · Wake up · What is the expedition · Open the dialer · Open the atlas · Open the catalogue · Tell me a tip · Tell me something · Hello · Thank you · Stop listening · What can I say</p></details>
     <div class="shots">
       <div><img class="shot" src="img/voice-tap-menu.webp" alt="Laylaps tap menu with Talk to me and Always listening options" width="364" height="585" loading="lazy"><div class="cap">Talk to me is in his tap menu.</div></div>
@@ -212,14 +231,14 @@
       <div><img class="shot" src="img/voice-heard-sleep.webp" alt="Laylaps showing the words go to sleep after hearing them" width="503" height="370" loading="lazy"><div class="cap">He shows what he heard.</div></div>
       <div><img class="shot" src="img/voice-tip-reply.webp" alt="Laylaps answering with a tip after being asked for one" width="497" height="390" loading="lazy"><div class="cap">Ask for a tip and he answers.</div></div>
     </div>
-    <p class="cap">A demo video is coming soon. Other languages will be looked at later.</p></div>
+    <p class="cap">A demo video is coming soon.</p></div>
   </details>
 
   <details class="chart faq">
     <summary class="chart-head"><span class="pip"></span><span class="kick">Help</span><span class="ttl">Windows says "unknown publisher"?</span><span class="arr">&#9662;</span></summary>
     <div class="faq-body"><details class="faq-q" open><summary>What do I click?</summary><p>The app is free and not code-signed yet, so Windows may show a blue warning. Click More info, then Run anyway. After that, updates install by themselves inside the app.</p></details>
     <details class="faq-q"><summary>Which Mac do I have?</summary><p>Apple menu, then About This Mac. If it says Apple M1, M2, M3 or newer, choose Apple chip. If it says Intel, choose Intel. The first time, right-click the app and choose Open.</p></details>
-    <details class="faq-q"><summary>Is it safe?</summary><p>The code is public on GitHub. The app only contacts the Hub (expedition schedule and the rare pet list), GitHub (updates, checked about every 10 minutes while it is open, and voice packs you choose), Google Fonts (the fonts) and jsDelivr (picture reading files, only when you use that). If you add your own Claude key, your Atlas questions go to Anthropic, with the expedition status and any Catalogue entries Atlas looks up for them. Weather alerts, if you turn them on, send the city you type to OpenStreetMap and Open-Meteo. Your Catalogue and settings stay on your computer. With your own key, Anthropic may also search the web to answer your question. If you ask it about the weather, Atlas also sends Anthropic the town you set. Game questions asked to Atlas or Laylaps are looked up on the No Man's Sky Wiki (nomanssky.fandom.com), which receives only the item or topic. The better ears speech model for the Companion is downloaded once from huggingface.co, only if you say yes.</p></details></div>
+    <details class="faq-q"><summary>Is it safe?</summary><p>The code is public on GitHub. The app only contacts the Hub (expedition schedule and the rare pet list), GitHub (updates, checked about every 10 minutes while it is open, voice packs you choose, and his speaking voice only if you say yes), Google Fonts (the fonts) and jsDelivr (picture reading files, only when you use that). If you add your own Claude key, your Atlas questions go to Anthropic, with the expedition status and any Catalogue entries Atlas looks up for them. Weather alerts, if you turn them on, send the city you type to OpenStreetMap and Open-Meteo. Your Catalogue and settings stay on your computer. With your own key, Anthropic may also search the web to answer your question. If you ask it about the weather, Atlas also sends Anthropic the town you set. Game questions asked to Atlas or Laylaps are looked up on the No Man's Sky Wiki (nomanssky.fandom.com), which receives only the item or topic. The better ears speech model for the Companion is downloaded once from huggingface.co, only if you say yes. To stay quiet while you play, the app checks whether No Man's Sky is in the list of running programs, and that never leaves your computer. If you switch on the portal address spotter, it looks at text and pictures you copy for a portal address and ignores everything else.</p></details></div>
   </details>
 
   <footer style="margin-top:26px;padding-top:14px;border-top:1px solid var(--border-soft);text-align:center">
@@ -270,6 +289,6 @@
 </script>
 <script>(function(){var v=document.getElementById('heroVid');if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause();}})();</script>
 <script src="/nms-tour.js?v=3"></script>
-<script>NMSTour.init({id:'companion',button:{after:'[data-lang-btn]',className:'install-btn',label:'\u25b7 TOUR'},steps:[{"sel":"#dlMain","title":"Your download","body":"The right file for your computer is picked for you. One tap and it downloads, no GitHub page in between."},{"sel":"#dlOthers","title":"Another system?","body":"Pick Windows, Mac (Apple chip or Intel) or Linux here. Not sure which Mac you have? The Help box at the bottom explains."},{"sel":"#shotsBox","title":"What Laylaps does","body":"He floats on your screen, decodes transmission alerts, and comes with expeditions, a Portal Dialer, an Atlas assistant and a Catalogue."}]});</script>
+<script>NMSTour.init({id:'companion',button:{after:'[data-lang-btn]',className:'install-btn',label:'\u25b7 TOUR'},steps:[{"sel":"#dlMain","title":"Your download","body":"The right file for your computer is picked for you. One tap and it downloads, no GitHub page in between."},{"sel":"#dlOthers","title":"Another system?","body":"Pick Windows, Mac (Apple chip or Intel) or Linux here. Not sure which Mac you have? The Help box at the bottom explains."},{"sel":"#shotsBox","title":"What Laylaps does","body":"He floats on your screen, decodes transmission alerts, and comes with expeditions, a Portal Dialer, an Atlas assistant and a Catalogue."},{"sel":"#playBox","title":"Made for playing","body":"He keeps quiet while you play, answers typed questions and spots portal addresses you copy. Tap this bar to see more."}]});</script>
 <script src="/nms-totop.js?v=3"></script>
 </body></html>

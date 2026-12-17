@@ -15,6 +15,8 @@ The download page for the free [NMS Companion](https://github.com/elegra1965-sou
 
 ![The Help box open on the Chrome and Smart App Control rows](screenshots/help-blocked.jpg)
 
+The same box (Installing, or blocked?) also has Linux run steps and the current macOS "Open Anyway" steps.
+
 ## Privacy
 The page sends nothing about you anywhere. Visits, downloads and button use are counted anonymously with GoatCounter (no cookies, nothing that identifies you), the same as the other Hub sites.
 

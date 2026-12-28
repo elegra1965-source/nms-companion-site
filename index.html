@@ -2,9 +2,9 @@
 <html lang="en"><head><meta charset="utf-8">
 <script>/* visitor stats: GoatCounter (free, no cookies), same dashboard as the Hub; pages are recorded as host/path */(function(){if(!/(^|\.)nomansskyhub\.app$/.test(location.hostname))return;window.goatcounter={path:function(p){return location.host+p}};var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.setAttribute("data-goatcounter","https://nomansskyhub.goatcounter.com/count");document.head.appendChild(s);})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NMS Companion: free Laylaps desktop sentinel for No Man's Sky | Download</title>
+<title>NMS Companion: free Laylaps desktop sentinel for No Man's Sky | Play testing</title>
 <script src="/calm.js?v=3"></script>
-<script src="/lang.js?v=18"></script>
+<script src="/lang.js?v=19"></script>
 <script src="/nms-events.js?v=20261123" defer></script>
 <meta name="robots" content="max-image-preview:large">
 <meta name="description" content="Free No Man's Sky desktop companion for Windows, Mac and Linux. Laylaps floats on your screen, shares random quotes, lore and tips, and comes with expeditions, a Portal Dialer, an Atlas assistant, a Catalogue and alerts.">
@@ -145,7 +145,7 @@
   .cap{font-size:14px;color:var(--text-dim);line-height:1.5;margin-top:8px}
   .feat{margin:0;padding:0;list-style:none}.feat li{padding:9px 0;border-top:1px solid var(--border-soft);font-size:15px;line-height:1.45}.feat li:first-child{border-top:0}.feat b{color:var(--white)}
   .mobile-only{display:none}
-  .on-mobile .mobile-only{display:block}#mailShare{display:none;text-align:center;margin-top:8px}.on-mobile #mailShare.on{display:block}.on-mobile .dl-main{display:none}
+  .on-mobile .mobile-only{display:block}#mailShare{display:none;text-align:center;margin-top:8px}.on-mobile #mailShare.on{display:block}.on-mobile .dl-main{display:none}.on-mobile #dlMain{display:flex;margin-bottom:12px}
   button.dl-main{font:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}.on-mobile .dl-main.share-btn{display:flex;margin-bottom:12px}
   .hs-glyphs{font-variant-ligatures:none}
 </style>
@@ -163,21 +163,13 @@
   <p class="lead">Meet Laylaps. He floats on your screen while you play, shares random quotes, lore and tips, and comes with expeditions, a Portal Dialer, an Atlas assistant, a Catalogue and alerts.</p>
 
   <div class="trans-box" id="dlBox">
-    <div class="trans-label" id="dlLabel">Download</div>
-    <a class="dl-main" id="dlMain" href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Setup.exe" download="NMS-Companion-Setup.exe"><img class="ci" src="/crystal/ci-install.webp?v=20261112" alt="" width="24" height="24"><span id="dlMainLbl">Download for Windows</span></a>
-    <div class="dl-note" id="dlNote">Free. The right file for your computer is chosen for you.</div>
-    <div class="dl-note" id="dlWarn" style="margin-top:-4px;font-size:12.5px">Chrome or Windows warns you? That is normal for a new free app. <a href="#helpBox" id="helpLink" style="color:var(--cyan)">Here is what to click.</a></div>
-    <div class="dl-note mobile-only" id="dlMobile">NMS Companion runs on a computer. Open this page on your PC, Mac or Linux machine to download it.</div>
+    <div class="trans-label" id="dlLabel">Now in play testing</div>
+    <a class="dl-main" id="dlMain" href="https://discord.gg/hVUK9WAKsX" target="_blank" rel="noopener"><span id="dlMainLbl">Join the Discord to play test</span></a>
+    <div class="dl-note" id="dlNote">Free. Testers get the download in our Discord.</div>
+    <div class="dl-note"><span>Then pick the early builds option in the welcome questions.</span></div>
+    <div class="dl-note mobile-only" id="dlMobile">NMS Companion runs on a computer. Join on your phone, then download it on your PC, Mac or Linux machine.</div>
     <button type="button" class="dl-main share-btn mobile-only" id="shareBtn"><img class="ci" src="/crystal/ci-share.webp?v=20261112" alt="Share" width="24" height="24"><span id="shareLbl">Send this link to my computer</span></button>
     <a class="dl-note" id="mailShare" href="mailto:?subject=NMS%20Companion&amp;body=https%3A%2F%2Fcompanion.nomansskyhub.app%2F">Email it to me</a>
-    <div class="dl-others" id="dlOthers" translate="no">
-      <a href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Setup.exe" download="NMS-Companion-Setup.exe" data-os="win">Windows</a>
-      <a href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Mac-arm64.dmg" download="NMS-Companion-Mac-arm64.dmg" data-os="mac-arm">Mac · Apple chip</a>
-      <a href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Mac-x64.dmg" download="NMS-Companion-Mac-x64.dmg" data-os="mac-intel">Mac · Intel</a>
-      <a href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Linux.AppImage" download="NMS-Companion-Linux.AppImage" data-os="linux">Linux</a>
-    </div>
-    <div class="dl-note" style="margin-bottom:0"><a href="https://github.com/elegra1965-source/nms-companion/releases/latest/download/NMS-Companion-Portable.exe" download="NMS-Companion-Portable.exe" style="color:var(--cyan)">Windows portable version (no install)</a></div>
-    <div class="dl-note" style="margin:10px 0 0"><span>Want to help test early builds?</span> <a href="https://discord.gg/hVUK9WAKsX" target="_blank" rel="noopener" style="color:var(--cyan)">Join the Discord</a><br><span>Then pick the early builds option in the welcome questions.</span></div>
   </div>
 
   <div class="trans-box" id="shotsBox">
@@ -250,7 +242,7 @@
   <details class="chart faq" id="helpBox">
     <summary class="chart-head"><span class="pip"></span><span class="kick">Help</span><span class="ttl">Installing, or blocked?</span><span class="arr">&#9662;</span></summary>
     <div class="faq-body"><details class="faq-q" open><summary>Chrome will not finish the download</summary><p>Chrome holds back new apps it does not know yet. Click the download arrow at the top right of Chrome, find NMS-Companion-Setup.exe, press the three dots, then Keep (and Keep anyway if it asks). A file ending in .crdownload is not finished, so delete it and try again.</p></details>
-    <details class="faq-q"><summary>Chrome shows an Install button?</summary><p>The Install button in Chrome's address bar only installs this web page as a small app, not the Companion. To get Laylaps, use the Download button at the top of this page.</p></details>
+    <details class="faq-q"><summary>Chrome shows an Install button?</summary><p>The Install button in Chrome's address bar only installs this web page as a small app, not the Companion. To get Laylaps, join the Discord with the button at the top of this page.</p></details>
     <details class="faq-q"><summary>Windows shows a blue warning</summary><p>The app is free and not code-signed yet, so Windows may show a blue warning. Click More info, then Run anyway. After that, updates install by themselves inside the app.</p></details>
     <details class="faq-q"><summary>Smart App Control blocked it</summary><p><b>Switching this off is your own choice and at your own risk.</b> Smart App Control is a Windows protection that blocks apps it does not know, and it has no Run anyway button. Turning it off lowers protection for all your apps, not only this one, so skip this if you are not comfortable with that.</p><p>To switch it off: open Windows Security, then App &amp; browser control, then Smart App Control settings, and choose Off. Run the installer, then switch it back on if you can. On an up to date Windows 11 that usually works; on older versions it needs a Windows reset.</p></details>
     <details class="faq-q"><summary>Which Mac do I have?</summary><p>Apple menu, then About This Mac. If it says Apple M1, M2, M3 or newer, choose Apple chip. If it says Intel, choose Intel.</p></details>
@@ -283,21 +275,8 @@
 <script>window.addEventListener("load",function(){if(/[?&]feedback=1|#feedback/.test(location.search+location.hash))setTimeout(function(){var b=document.getElementById("fbOpenBtn");if(b)b.click();var q=new URLSearchParams(location.search),ty=q.get("fbtype"),tx=q.get("fbtext");if(ty||tx)setTimeout(function(){var r=document.querySelector('input[name=fbType][value="'+(ty==="bug"||ty==="idea"||ty==="other"?ty:"review")+'"]');if(r){r.checked=true;r.dispatchEvent(new Event("change",{bubbles:true}));r.click&&r.click();}var t=document.getElementById("fbText");if(t&&tx){t.value=tx.slice(0,1000);t.dispatchEvent(new Event("input",{bubbles:true}));}},300);},600);});</script>
 <script>
 (function(){
-  var R='https://github.com/elegra1965-source/nms-companion/releases/latest/download/';
-  var ua=navigator.userAgent||'',pl=(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'';
-  var os='win',mobile=/Android|iPhone|iPad|iPod/i.test(ua);
-  if(/Mac/i.test(pl+ua)&&!mobile)os='mac';else if(/Linux|X11|CrOS/i.test(pl+ua)&&!mobile)os='linux';
-  var main=document.getElementById('dlMain'),lbl=document.getElementById('dlMainLbl'),note=document.getElementById('dlNote');
+  if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent||''))document.body.classList.add('on-mobile');
   function T(s){return window.NMS_T?window.NMS_T(s):s}
-  function set(){
-    var f='NMS-Companion-Setup.exe',t='Download for Windows';
-    if(os==='mac'){f='NMS-Companion-Mac-arm64.dmg';t='Download for Mac';}
-    if(os==='linux'){f='NMS-Companion-Linux.AppImage';t='Download for Linux';}
-    main.href=R+f;main.setAttribute('download',f);lbl.textContent=T(t);
-    if(os==='mac')note.textContent=T('This is the Apple chip version (M1 and newer). Intel Mac? Use the Intel button below.');
-    if(mobile)document.body.classList.add('on-mobile');
-    document.querySelectorAll('#dlOthers a').forEach(function(a){var d=a.getAttribute('data-os');a.classList.toggle('sel',!mobile&&(d===os||(os==='mac'&&d==='mac-arm')));});
-  }
   var sb=document.getElementById('shareBtn'),sl=document.getElementById('shareLbl'),U='https://companion.nomansskyhub.app/';
   var ml=document.getElementById('mailShare');if(ml&&!navigator.share){ml.classList.add('on');}
   if(sb)sb.addEventListener('click',function(){
@@ -305,11 +284,11 @@
     var done=function(){sl.textContent=T('Link copied. Open it on your computer.');setTimeout(function(){sl.textContent=T('Send this link to my computer');},3500);};
     try{navigator.clipboard.writeText(U).then(done,function(){prompt('',U);});}catch(e){prompt('',U);}
   });
-  set();document.addEventListener('nms-lang',function(){set();if(sl)sl.textContent=T('Send this link to my computer');});
+  document.addEventListener('nms-lang',function(){if(sl)sl.textContent=T('Send this link to my computer');});
 })();
 </script>
 <script>(function(){var v=document.getElementById('heroVid');if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause();}})();</script>
 <script src="/nms-tour.js?v=3"></script>
-<script>NMSTour.init({id:'companion',button:{after:'[data-lang-btn]',className:'install-btn',label:'\u25b7 TOUR'},steps:[{"sel":"#dlMain","title":"Your download","body":"The right file for your computer is picked for you. One tap and it downloads, no GitHub page in between."},{"sel":"#dlOthers","title":"Another system?","body":"Pick Windows, Mac (Apple chip or Intel) or Linux here. Not sure which Mac you have? The Help box at the bottom explains."},{"sel":"#shotsBox","title":"What Laylaps does","body":"He floats on your screen, decodes transmission alerts, and comes with expeditions, a Portal Dialer, an Atlas assistant and a Catalogue."},{"sel":"#playBox","title":"Made for playing","body":"He keeps quiet while you play, answers typed questions and spots portal addresses you copy. Tap this bar to see more."}]});</script>
+<script>NMSTour.init({id:'companion',button:{after:'[data-lang-btn]',className:'install-btn',label:'\u25b7 TOUR'},steps:[{"sel":"#dlMain","title":"Join the testers","body":"Press this to join our Discord. Testers get the download there."},{"sel":"#shotsBox","title":"What Laylaps does","body":"He floats on your screen, decodes transmission alerts, and comes with expeditions, a Portal Dialer, an Atlas assistant and a Catalogue."},{"sel":"#playBox","title":"Made for playing","body":"He keeps quiet while you play, answers typed questions and spots portal addresses you copy. Tap this bar to see more."}]});</script>
 <script src="/nms-totop.js?v=3"></script>
 </body></html>

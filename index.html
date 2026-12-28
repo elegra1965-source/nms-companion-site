@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NMS Companion: free Laylaps desktop sentinel for No Man's Sky | Play testing</title>
 <script src="/calm.js?v=3"></script>
-<script src="/lang.js?v=19"></script>
+<script src="/lang.js?v=20"></script>
 <script src="/nms-events.js?v=20261123" defer></script>
 <meta name="robots" content="max-image-preview:large">
 <meta name="description" content="Free No Man's Sky desktop companion for Windows, Mac and Linux. Laylaps floats on your screen, shares random quotes, lore and tips, and comes with expeditions, a Portal Dialer, an Atlas assistant, a Catalogue and alerts.">
@@ -148,6 +148,8 @@
   .on-mobile .mobile-only{display:block}#mailShare{display:none;text-align:center;margin-top:8px}.on-mobile #mailShare.on{display:block}.on-mobile .dl-main{display:none}.on-mobile #dlMain{display:flex;margin-bottom:12px}
   button.dl-main{font:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}.on-mobile .dl-main.share-btn{display:flex;margin-bottom:12px}
   .hs-glyphs{font-variant-ligatures:none}
+  #shotsBox>.faq-body .feat li:first-child{padding-top:4px}
+  .cred{margin-top:8px}.cred>summary{cursor:pointer;list-style:none;display:inline-block;padding:8px 10px;font-size:11px;color:var(--cyan)}.cred>summary::-webkit-details-marker{display:none}.cred>summary::after{content:" \25BE"}.cred[open]>summary::after{content:" \25B4"}
 </style>
 </head>
 <body>
@@ -168,27 +170,30 @@
     <div class="dl-note" id="dlNote">Free. Testers get the download in our Discord.</div>
     <div class="dl-note"><span>Then pick the early builds option in the welcome questions.</span></div>
     <div class="dl-note mobile-only" id="dlMobile">NMS Companion runs on a computer. Join on your phone, then download it on your PC, Mac or Linux machine.</div>
+    <div class="dl-note">Everything is saved on your own computer. Nothing about you is sent anywhere.</div>
     <button type="button" class="dl-main share-btn mobile-only" id="shareBtn"><img class="ci" src="/crystal/ci-share.webp?v=20261112" alt="Share" width="24" height="24"><span id="shareLbl">Send this link to my computer</span></button>
     <a class="dl-note" id="mailShare" href="mailto:?subject=NMS%20Companion&amp;body=https%3A%2F%2Fcompanion.nomansskyhub.app%2F">Email it to me</a>
   </div>
 
-  <div class="trans-box" id="shotsBox">
-    <div class="trans-label">What it does</div>
+  <details class="chart faq" id="shotsBox">
+    <summary class="chart-head"><span class="pip"></span><span class="kick">About</span><span class="ttl">What he does</span><span class="arr">&#9662;</span></summary>
+    <div class="faq-body">
     <ul class="feat">
       <li><b>Laylaps</b> floats on your screen, wanders, reacts when you tap, tickle or throw him, tells you lore from his tap menu, and sleeps when you ask or when you are away.</li>
       <li><b>Made for playing</b>: he moves aside and keeps quiet while you are in No Man's Sky, and you can ask him things by typing or talking.</li>
       <li><b>Alerts</b> for new expeditions, 24 hour and 1 hour reminders, and update day.</li>
       <li><b>Portal Dialer</b>, <b>Atlas assistant</b> and a <b>Catalogue</b> for your systems, bases, discoveries and pets, with a rare pet finder you can search by name and a battle chart that shows which creature type wins.</li>
-      <li>Everything is saved on your own computer. Nothing about you is sent anywhere.</li>
     </ul>
     <div class="shots">
-      <div><img class="shot" src="img/expedition.webp" alt="The Expedition tab with a live countdown, the next expedition and community research" width="564" height="918" loading="lazy"><div class="cap">The Expedition tab, live from the Hub.</div></div>
+      <div><img class="shot" src="img/expedition.webp?v=20261228" alt="The Expedition tab with a live countdown, the next expedition and community research" width="536" height="859" loading="lazy"><div class="cap">The Expedition tab, live from the Hub.</div></div>
     </div>
   </div>
+  </details>
 
   <details class="chart faq" id="clipsBox">
     <summary class="chart-head"><span class="pip"></span><span class="kick">Videos</span><span class="ttl">Watch Laylaps in action</span><span class="arr">&#9662;</span></summary>
     <div class="faq-body"><div class="shots">
+      <div><video class="shot" src="img/scan.webm" muted loop playsinline controls preload="metadata" aria-label="Laylaps flying to a No Man's Sky desktop shortcut, scanning it and telling you what he found"></video><div class="cap">He scans a desktop shortcut.</div></div>
       <div><video class="shot" src="img/wander.webm" muted loop playsinline controls preload="metadata" aria-label="Laylaps wandering around the desktop"></video><div class="cap">He wanders around your screen.</div></div>
       <div><video class="shot" src="img/thrown.webm" muted loop playsinline controls preload="metadata" aria-label="Laylaps being thrown across the screen and getting dizzy"></video><div class="cap">Throw him and he gets dizzy.</div></div>
       <div><video class="shot" src="img/sleep.webm" muted loop playsinline controls preload="metadata" aria-label="Laylaps going to sleep, then waking up and greeting the player"></video><div class="cap">Put him to sleep, then wake him up.</div></div>
@@ -253,9 +258,12 @@
 
   <footer style="margin-top:26px;padding-top:14px;border-top:1px solid var(--border-soft);text-align:center">
     <div translate="no" style="font-family:'Orbitron',monospace;font-size:10px;letter-spacing:1px;color:var(--text-dim)">Built by elegra1965 &middot; Traveller T672B774 &middot; Friend code MGD8-C6PP-XKFGT</div>
-    <div style="font-size:10.5px;color:var(--text-dim);margin-top:8px;line-height:1.5">A free, fan-made project inspired by the aesthetic of No Man's Sky. Not affiliated with, sponsored by, or endorsed by Hello Games.<br>No Man's Sky, its names, pictures and sounds belong to Hello Games. The Atlas and Laylaps artwork is used as fan art with credit to Hello Games.</div>
+    <div style="font-size:10.5px;color:var(--text-dim);margin-top:8px;line-height:1.5">A free, fan-made project inspired by the aesthetic of No Man's Sky. Not affiliated with, sponsored by, or endorsed by Hello Games.</div>
+    <details class="cred"><summary>Credits &amp; privacy</summary>
+    <div style="font-size:10.5px;color:var(--text-dim);margin-top:6px;line-height:1.5">No Man's Sky, its names, pictures and sounds belong to Hello Games. The Atlas and Laylaps artwork is used as fan art with credit to Hello Games.</div>
     <div style="font-size:10.5px;color:var(--text-dim);margin-top:6px;line-height:1.5">The 3D Laylaps model is adapted from a Laylaps robot model by The_Mad_Printer on Cults3D, shared under CC BY-SA.</div>
     <div style="font-size:10.5px;color:var(--text-dim);margin-top:6px;line-height:1.5">Visits, downloads and button use are counted anonymously with GoatCounter: no cookies, nothing that identifies you.</div>
+    </details>
     <div style="margin-top:12px"><button type="button" class="nms-fb-btn" id="fbOpenBtn" data-nms-feedback aria-haspopup="dialog" style="display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid rgba(0,229,255,.3);color:var(--cyan);font-family:'Orbitron',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:10px 16px;cursor:pointer"><img class="nms-fb-ico" src="/nms-feedback/fb-ico-review.webp?v=20261206" srcset="/nms-feedback/fb-ico-review@2x.webp?v=20261206 2x" alt="Reviews and feedback" width="20" height="20"><span data-fbt="REVIEWS &amp; FEEDBACK">REVIEWS &amp; FEEDBACK</span></button></div>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px">
       <span style="flex-basis:100%;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:'Orbitron',sans-serif;text-transform:uppercase;font-size:10px;letter-spacing:2px;color:var(--cyan)"><img class="ci" src="/nms-ci/ci-nodes.webp?v=20261121" srcset="/nms-ci/ci-nodes@2x.webp?v=20261121 2x" alt="Other nodes" width="20" height="20"> Other Nodes</span>

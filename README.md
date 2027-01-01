@@ -1,14 +1,14 @@
 # NMS Companion site
 
-The download page for the free [NMS Companion](https://github.com/elegra1965-source/nms-companion) desktop app, part of the [No Man's Sky Hub](https://nomansskyhub.app) family. Live at **https://companion.nomansskyhub.app**.
+The home page for the free [NMS Companion](https://github.com/elegra1965-source/nms-companion) desktop app, part of the [No Man's Sky Hub](https://nomansskyhub.app) family. Live at **https://companion.nomansskyhub.app**.
 
 ![The NMS Companion download page on a phone](screenshots/companion-page.jpg)
 
 ## What the page does
-- Picks the right installer for the visitor's computer (Windows, Mac Apple chip or Intel, Linux) and downloads it straight from the latest GitHub release, so nobody has to browse GitHub. The links always point at the newest release, so the page never needs updating for a new app version.
-- Windows portable version, a short "What it does" box, folds for videos, **Made for playing** (game mode, typed questions, portal address spotter, Laylaps' own voice, start with computer), **Talk to Laylaps** and Help.
+- **Play testing:** until launch, the download button is replaced by **Join the Discord to play test**. Testers get the app in elegra1965's Discord (pick the early builds option in the welcome questions).
+- A scanning clip, and folded boxes for **What he does**, videos, credits and privacy, **Made for playing** (game mode, typed questions, portal address spotter, Laylaps' own voice, start with computer), **Talk to Laylaps** and Help.
 - On a phone it says to open the page on a computer, and can send the link to yourself.
-- A **Help** box for when Chrome or Windows blocks the unsigned installer: Chrome's Keep step, the Windows blue warning, and Smart App Control (with an own-risk warning), plus a short line under the download button that opens it.
+- A **Help** box for when Chrome or Windows blocks the unsigned installer: Chrome's Keep step, the Windows blue warning, and Smart App Control (with an own-risk warning), with Linux run steps and macOS steps too.
 - English plus Spanish, German, Dutch, Polish, French, Portuguese (Brazil), Italian, Russian, Ukrainian, Chinese (Simplified), Japanese and Korean, a quick tour, Calm mode, reviews and feedback, and the Other Nodes list, like every Hub site.
 
 ![The Made for playing section: Laylaps in game mode, the type box and a spotted portal address](screenshots/made-for-playing.jpg)
